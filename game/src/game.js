@@ -419,6 +419,8 @@ window.addEventListener("keydown", (ev) => {
   else if (ev.key === "e" || ev.key === "E") world.tool = "harvest";
   else if (ev.key === " ") { ev.preventDefault(); endDay(world); if (world.gameOver) view.screen = "end"; }
   else if (ev.key >= "1" && ev.key <= "3") world.selectedSeed = CROP_IDS[Number(ev.key) - 1];
+  else if (ev.key === "s" || ev.key === "S") sellBasket(world);
+  else if (ev.key === "b" || ev.key === "B") buySeed(world, world.selectedSeed);
   render();
 });
 
