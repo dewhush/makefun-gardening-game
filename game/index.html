@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sunpatch Garden</title>
+<style>
+  html, body {
+    margin: 0;
+    height: 100%;
+    background: #f6edda;
+    overflow: hidden;
+  }
+  body {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: #3b3527;
+  }
+  #stage {
+    display: block;
+    width: min(100vw, calc(100vh * 16 / 9));
+    height: min(100vh, calc(100vw * 9 / 16));
+    background: #f6edda;
+    touch-action: none;
+    cursor: crosshair;
+    outline: none;
+  }
+</style>
+</head>
+<body>
+<canvas id="stage" width="1280" height="720" tabindex="0" aria-label="Sunpatch Garden, a canvas gardening game"></canvas>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
